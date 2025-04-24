@@ -5,7 +5,7 @@ Each chapter explains how the container was built and which extra settings were 
 
 [[Influxdb]] : Overview and Initialization Process (setup mode)
 
-[[Grafana]]
+[[Grafana]] : Overview and Provisioning in Grafana
 
 [[Caddy]]
 
