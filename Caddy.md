@@ -19,6 +19,8 @@ All traffic is automatically secured with HTTPS using Let’s Encrypt.
 The email is used for SSL certificate registration.
 The dummy :80 block is required by Caddy, even if nothing is configured for HTTP.
 
+If you want to learn how a Caddyfile should be setup, [here](https://caddyserver.com/docs/caddyfile-tutorial) is a good starting point. 
+
 Caddy makes it possible to access the services from outside the server using clean and secure URLs like:
 
 https://grafana-dlp.esi.li/
