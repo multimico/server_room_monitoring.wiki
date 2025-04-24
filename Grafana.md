@@ -92,4 +92,4 @@ On startup, Grafana reads the dashboards.yml and loads any dashboards found in t
 
 With this method, dashboards are version-controlled and automatically available, making the deployment process cleaner and more reliable—especially in environments where rebuilding from scratch is common.
 
-For fruther informations of provision {follow the link}[https://grafana.com/docs/grafana/latest/administration/provisioning/]
+For fruther informations of provision [follow this link](https://grafana.com/docs/grafana/latest/administration/provisioning/)
