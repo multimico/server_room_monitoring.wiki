@@ -10,3 +10,9 @@ Each chapter explains how the container was built and which extra settings were 
 [[Caddy]] : Let's Encrypt SSL certificates, Caddyfile, domain
 
 [[Prometheus]]
+
+[[Vault]]
+
+[[GitHub Secrets]]
+
+[[Git Secrets]]
