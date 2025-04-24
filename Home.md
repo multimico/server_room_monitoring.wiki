@@ -3,7 +3,7 @@ Welcome to the server_room_monitoring wiki!
 All the information about the containers is given in separate chapters. 
 Each chapter explains how the container was built and which extra settings were applied.
 
-[[Influxdb]]
+[[Influxdb]] : Overview and Initialization Process (setup mode)
 
 [[Grafana]]
 
