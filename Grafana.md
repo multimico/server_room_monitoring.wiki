@@ -60,7 +60,7 @@ Once logged in, the dashboard should be available immediately thanks to the prov
 
 ## Provisioning Without the Web UI
 
-Grafana provisioning also supports a workflow where dashboards and data sources are defined entirely through files—without creating anything manually in the web interface. This is especially useful for reproducibility and automation (e.g., in Docker setups or CI/CD pipelines).
+Grafana provisioning also supports a workflow where dashboards and data sources are defined entirely through files without creating anything manually in the web interface. This is especially useful for reproducibility and automation (e.g., in Docker setups or CI/CD pipelines).
 
 ### To set up a dashboard without the UI:
 
