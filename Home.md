@@ -7,6 +7,6 @@ Each chapter explains how the container was built and which extra settings were 
 
 [[Grafana]] : Overview and Provisioning in Grafana
 
-[[Caddy]]
+[[Caddy]] : Let's Encrypt SSL certificates, Caddyfile, domain
 
 [[Prometheus]]
