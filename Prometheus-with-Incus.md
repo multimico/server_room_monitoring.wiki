@@ -19,6 +19,9 @@ openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:secp384r1 -sha384 -keyou
 ```bash
 incus config trust add-certificate metrics.crt --type=metrics
 ```
+
+**This step needs to be repeded for all host machines**
+
 ### On the Monitoring Server (1163)
 
 4. Test connectivity with ping:
