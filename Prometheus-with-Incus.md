@@ -82,7 +82,6 @@ curl --cert metrics.crt --key metrics.key -k https://clt-lab-n-1180.zhaw.ch:8444
 * The -k flag skips SSL certificate verification (use proper CA certs in production)
 * Keep the .key file secure with chmod 600
 * Metrics are in Prometheus format, ready for scraping
-* Use the appropriate network name for your environment (e.g., bazbar)
 
 ### Troubleshooting
 
