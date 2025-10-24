@@ -11,6 +11,8 @@ Each chapter explains how the container was built and which extra settings were 
 
 [[Prometheus]]
 
+[[Prometheus with Incus]]
+
 [[Vault]]
 
 [[GitHub Secrets]]
