@@ -61,7 +61,11 @@ incus network list
 
 9. Create a VM to generate metrics:
 ```bash
-incus launch images:ubuntu/22.04 monitoring-vm --vm --network networkname
+# with network
+incus launch images:ubuntu/22.04 monitoring --network networkname
+
+# with profile
+incus launch images:ubuntu/22.04 monitoring --profile profilename
 ```
 
 ### Final Test on Monitoring Server (1163)
