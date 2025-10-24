@@ -33,6 +33,8 @@ ping clt-lab-n-1180.zhaw.ch
 nc -zv clt-lab-n-1180.zhaw.ch 8444
 ```
 6. Copy certificates manually from 1180 to 1163:
+**Needs to be done just once**
+
 On 1180 server, display certificates:
 ```bash
 cat ~/metrics.crt
